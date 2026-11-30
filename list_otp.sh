@@ -76,8 +76,9 @@ mkdir -p "${alfred_workflow_cache}"
 ##################################################
 # Get tokens in database
 
-2>&- sqlite3 -init /dev/null "${OTP}" "SELECT alfred FROM totp WHERE item LIKE '%${*}%' ORDER BY item" \
-    | sed 's/}//' > "${TOKENS}"
+2>&- sqlite3 -init /dev/null "${OTP}" "SELECT * FROM totp WHERE item LIKE '%${*}%' ORDER BY account" -json \
+    | jq -c '.[] | { title: "\(.issuer): \(.account)", subtitle: "", arg: .secret_key }' \
+	 > "${TOKENS}"
 
 
 ##################################################
@@ -100,6 +101,14 @@ cat "${MESSAGES}" | while read -r; do
 	echo -n ', "function": { "valid": "false", "subtitle": "'"${ST}"'" } }'
 	echo ', "arg": "'"${C}"'" }'
     fi
+done
+
+cat "${TOKENS}" | while read -r; do
+    KEY=$(jq -r .arg <<< "${REPLY}")
+    VAL="$(${OATHTOOL} -b --totp "${KEY}")"
+
+    # Set subtitle to current value and prepend a comma for the outer JSON
+    jq -c '.subtitle |= "'"${VAL}"'"' <<< "${REPLY}" | sed 's/^/,/'
 done
 
 if [ -n "${TOKENS}" ]; then
@@ -125,13 +134,6 @@ if [ -n "${TOKENS}" ]; then
 	echo -n '} }'
     fi
 fi
-
-cat "${TOKENS}" | while read -r; do
-    KEY="$(echo "${REPLY}" | cut -d'"' -f8)"
-    VAL="$(${OATHTOOL} -b --totp "${KEY}")"
-
-    echo "${REPLY}", '"subtitle": "'"${VAL}"'" }'
-done
 
 echo ']'
 echo ', "rerun": "'"${R}"'"'
