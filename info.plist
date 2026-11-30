@@ -182,7 +182,7 @@
 				<key>modifiers</key>
 				<integer>524288</integer>
 				<key>modifiersubtext</key>
-				<string>Copy key to clipboard</string>
+				<string>Copy secret key to clipboard</string>
 				<key>vitoclose</key>
 				<false/>
 			</dict>
@@ -222,7 +222,7 @@
 				<key>modifiers</key>
 				<integer>131072</integer>
 				<key>modifiersubtext</key>
-				<string>Show large type</string>
+				<string>Show code in large type</string>
 				<key>vitoclose</key>
 				<false/>
 			</dict>
@@ -290,7 +290,7 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>19B95A03-0F67-4287-A78D-081425983A00</string>
+				<string>49AE7543-61AA-4904-9413-1FB26DC81A33</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -1052,31 +1052,17 @@ oathtool -b --totp $1</string>
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>alignment</key>
-				<integer>2</integer>
-				<key>backgroundcolor</key>
-				<string>#000000FF</string>
-				<key>fadespeed</key>
+				<key>imageresizemode</key>
 				<integer>0</integer>
-				<key>fillmode</key>
-				<integer>1</integer>
-				<key>font</key>
-				<string>Andale Mono</string>
-				<key>ignoredynamicplaceholders</key>
+				<key>stackview</key>
 				<false/>
-				<key>largetypetext</key>
-				<string>{query}</string>
-				<key>textcolor</key>
-				<string></string>
-				<key>wrapat</key>
-				<integer>400</integer>
 			</dict>
 			<key>type</key>
-			<string>alfred.workflow.output.largetype</string>
+			<string>alfred.workflow.userinterface.image</string>
 			<key>uid</key>
-			<string>19B95A03-0F67-4287-A78D-081425983A00</string>
+			<string>49AE7543-61AA-4904-9413-1FB26DC81A33</string>
 			<key>version</key>
-			<integer>3</integer>
+			<integer>1</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -1084,16 +1070,9 @@ oathtool -b --totp $1</string>
 				<key>concurrently</key>
 				<false/>
 				<key>escaping</key>
-				<integer>102</integer>
+				<integer>0</integer>
 				<key>script</key>
-				<string>export PATH=/usr/local/bin:$PATH
-
-KEY=$(sqlite3 ${db} "select replace(otpauth,' ','%20') from totp where secret_key = '${1}'")
-ITEM=$(sqlite3 ${db} "select item from totp where secret_key = '${1}'")
-
-echo ${ITEM}
-echo
-qrencode -o - -t asciii "${KEY}"</string>
+				<string></string>
 				<key>scriptargtype</key>
 				<integer>1</integer>
 				<key>scriptfile</key>
@@ -1267,17 +1246,10 @@ OTP will also search recent Messages for authentication codes.</string>
 			<key>ypos</key>
 			<real>780</real>
 		</dict>
-		<key>19B95A03-0F67-4287-A78D-081425983A00</key>
-		<dict>
-			<key>colorindex</key>
-			<integer>7</integer>
-			<key>xpos</key>
-			<real>565</real>
-			<key>ypos</key>
-			<real>720</real>
-		</dict>
 		<key>27537F20-C84B-4F7A-B745-1EADCEB39F6E</key>
 		<dict>
+			<key>colorindex</key>
+			<integer>4</integer>
 			<key>xpos</key>
 			<real>215</real>
 			<key>ypos</key>
@@ -1300,6 +1272,15 @@ OTP will also search recent Messages for authentication codes.</string>
 			<real>725</real>
 			<key>ypos</key>
 			<real>430</real>
+		</dict>
+		<key>49AE7543-61AA-4904-9413-1FB26DC81A33</key>
+		<dict>
+			<key>colorindex</key>
+			<integer>7</integer>
+			<key>xpos</key>
+			<real>565</real>
+			<key>ypos</key>
+			<real>720</real>
 		</dict>
 		<key>4E800D09-582B-41F0-BE29-82C9F05B77C6</key>
 		<dict>
@@ -1646,7 +1627,7 @@ OTP will also search recent Messages for authentication codes.</string>
 		</dict>
 	</array>
 	<key>version</key>
-	<string>2.2.0</string>
+	<string>3.0.0</string>
 	<key>webaddress</key>
 	<string>https://github.com/ajrosen/Alfred</string>
 </dict>
