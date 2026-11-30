@@ -12,18 +12,6 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>64214BDB-E065-4B35-A29E-8AA91D8F1D49</string>
-				<key>modifiers</key>
-				<integer>0</integer>
-				<key>modifiersubtext</key>
-				<string></string>
-				<key>sourceoutputuid</key>
-				<string>CC1A8D3B-D1C4-419F-AA03-A11587F294E8</string>
-				<key>vitoclose</key>
-				<false/>
-			</dict>
-			<dict>
-				<key>destinationuid</key>
 				<string>43DAB77B-05D2-434E-8CAA-48E72B83B93E</string>
 				<key>modifiers</key>
 				<integer>0</integer>
@@ -43,6 +31,18 @@
 				<string></string>
 				<key>sourceoutputuid</key>
 				<string>E3DF504D-AD30-4467-B0F4-880B34AD597A</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>64214BDB-E065-4B35-A29E-8AA91D8F1D49</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>sourceoutputuid</key>
+				<string>CC1A8D3B-D1C4-419F-AA03-A11587F294E8</string>
 				<key>vitoclose</key>
 				<false/>
 			</dict>
@@ -722,25 +722,6 @@ end alfred_script</string>
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>autopaste</key>
-				<false/>
-				<key>clipboardtext</key>
-				<string>{query}</string>
-				<key>ignoredynamicplaceholders</key>
-				<false/>
-				<key>transient</key>
-				<true/>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.output.clipboard</string>
-			<key>uid</key>
-			<string>64214BDB-E065-4B35-A29E-8AA91D8F1D49</string>
-			<key>version</key>
-			<integer>3</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
 				<key>argument</key>
 				<string>{query}</string>
 				<key>passthroughargument</key>
@@ -757,6 +738,48 @@ end alfred_script</string>
 			<string>5E7AAB9D-A54F-4762-AAC9-3B9C1B95D203</string>
 			<key>version</key>
 			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>autopaste</key>
+				<true/>
+				<key>clipboardtext</key>
+				<string>{query}</string>
+				<key>ignoredynamicplaceholders</key>
+				<false/>
+				<key>transient</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.clipboard</string>
+			<key>uid</key>
+			<string>43DAB77B-05D2-434E-8CAA-48E72B83B93E</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>0</integer>
+				<key>script</key>
+				<string></string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string>return.applescript</string>
+				<key>type</key>
+				<integer>8</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>DC1BF719-FE89-46ED-87EB-A7305298DB53</string>
+			<key>version</key>
+			<integer>2</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -880,64 +903,37 @@ oathtool -b --totp $1</string>
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>autopaste</key>
-				<true/>
-				<key>clipboardtext</key>
-				<string>{query}</string>
+				<key>alignment</key>
+				<integer>0</integer>
+				<key>backgroundcolor</key>
+				<string></string>
+				<key>fadespeed</key>
+				<integer>0</integer>
+				<key>fillmode</key>
+				<integer>0</integer>
+				<key>font</key>
+				<string></string>
 				<key>ignoredynamicplaceholders</key>
 				<false/>
-				<key>transient</key>
-				<true/>
+				<key>largetypetext</key>
+				<string>{query}</string>
+				<key>textcolor</key>
+				<string></string>
+				<key>wrapat</key>
+				<integer>50</integer>
 			</dict>
 			<key>type</key>
-			<string>alfred.workflow.output.clipboard</string>
+			<string>alfred.workflow.output.largetype</string>
 			<key>uid</key>
-			<string>43DAB77B-05D2-434E-8CAA-48E72B83B93E</string>
+			<string>5A9EEE5E-A715-4739-80EC-7AD64C7C68E5</string>
 			<key>version</key>
 			<integer>3</integer>
 		</dict>
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>concurrently</key>
-				<false/>
-				<key>escaping</key>
-				<integer>0</integer>
-				<key>script</key>
-				<string></string>
-				<key>scriptargtype</key>
-				<integer>1</integer>
-				<key>scriptfile</key>
-				<string>return.applescript</string>
-				<key>type</key>
-				<integer>8</integer>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.action.script</string>
-			<key>uid</key>
-			<string>DC1BF719-FE89-46ED-87EB-A7305298DB53</string>
-			<key>version</key>
-			<integer>2</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
 				<key>conditions</key>
 				<array>
-					<dict>
-						<key>inputstring</key>
-						<string>{var:mod}</string>
-						<key>matchcasesensitive</key>
-						<false/>
-						<key>matchmode</key>
-						<integer>0</integer>
-						<key>matchstring</key>
-						<string>control</string>
-						<key>outputlabel</key>
-						<string>paste</string>
-						<key>uid</key>
-						<string>CC1A8D3B-D1C4-419F-AA03-A11587F294E8</string>
-					</dict>
 					<dict>
 						<key>inputstring</key>
 						<string>{var:mod}</string>
@@ -965,6 +961,20 @@ oathtool -b --totp $1</string>
 						<string>large</string>
 						<key>uid</key>
 						<string>E3DF504D-AD30-4467-B0F4-880B34AD597A</string>
+					</dict>
+					<dict>
+						<key>inputstring</key>
+						<string>{var:mod}</string>
+						<key>matchcasesensitive</key>
+						<false/>
+						<key>matchmode</key>
+						<integer>0</integer>
+						<key>matchstring</key>
+						<string>control</string>
+						<key>outputlabel</key>
+						<string>paste</string>
+						<key>uid</key>
+						<string>CC1A8D3B-D1C4-419F-AA03-A11587F294E8</string>
 					</dict>
 				</array>
 				<key>elselabel</key>
@@ -1002,29 +1012,19 @@ oathtool -b --totp $1</string>
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>alignment</key>
-				<integer>0</integer>
-				<key>backgroundcolor</key>
-				<string></string>
-				<key>fadespeed</key>
-				<integer>0</integer>
-				<key>fillmode</key>
-				<integer>0</integer>
-				<key>font</key>
-				<string></string>
+				<key>autopaste</key>
+				<false/>
+				<key>clipboardtext</key>
+				<string>{query}</string>
 				<key>ignoredynamicplaceholders</key>
 				<false/>
-				<key>largetypetext</key>
-				<string>{query}</string>
-				<key>textcolor</key>
-				<string></string>
-				<key>wrapat</key>
-				<integer>50</integer>
+				<key>transient</key>
+				<true/>
 			</dict>
 			<key>type</key>
-			<string>alfred.workflow.output.largetype</string>
+			<string>alfred.workflow.output.clipboard</string>
 			<key>uid</key>
-			<string>5A9EEE5E-A715-4739-80EC-7AD64C7C68E5</string>
+			<string>64214BDB-E065-4B35-A29E-8AA91D8F1D49</string>
 			<key>version</key>
 			<integer>3</integer>
 		</dict>
@@ -1193,14 +1193,18 @@ qrencode -o - -t asciii "${KEY}"</string>
 		</dict>
 	</array>
 	<key>readme</key>
-	<string>Like [Authy](https://authy.com), [OTP Auth](https://cooperrs.de/otpauth.html), [Okta Verify](https://help.okta.com/en/prod/end-user/Content/Topics/end-user/ov-overview.htm), etc., but using your Mac and a SQLite database.
+	<string>## OTP
+
+Like [Authy](https://authy.com), [OTP Auth](https://cooperrs.de/otpauth.html), [Okta Verify](https://help.okta.com/en/prod/end-user/Content/Topics/end-user/ov-overview.htm), etc., but using your Mac and a SQLite database.
 
 
 ### YOU MUST PROTECT THE DATABASE
 
 The data stored is as sensitive as your passwords.  If someone gains access to your database they can create copies of every virtual MFA device you have stored.
 
-I recommend storing the database locally, or using a cloud storage service with end-to-end encryption.  Eg., [Sync.com](https://www.sync.com/?_sync_refer=e50112).
+This is true for all authenticator applications.
+
+I recommend storing the database locally, or using a cloud storage service with end-to-end encryption.  Eg., [Sync.com](https://www.sync.com/?_sync_refer=2dcb35af0) or [MEGA](https://mega.nz), but not iCloud, Dropbox, Google Drive, or OneDrive.
 
 
 ### Requirements
@@ -1214,24 +1218,24 @@ OTP relies on a few packages to generate tokens, import QR codes, and generate Q
 
 Virtual MFA devices typically have two fields: Issuer (the provider or service the device is associated with) and Account (usually the username you use to login).
 
-OTP adds an (optional) explicit ***Username*** field.  This can be useful when you have multiple logins to the same account.  Eg., an AWS account where you have separate MFA devices for different IAM users.
+OTP adds an (optional) explicit ***Username*** field.  This can be useful when you have multiple logins to the same account.  Eg., an AWS account where you have separate MFA devices for different IAM or Identity Center users.
 
 You can add a device with its QR code or with its secret key.
 
 - To use a QR code, either copy the image to the clipboard or save the image to a file.  When OTP finds a valid QR code in the clipboard (or you import from a file) it will fill in the form fields for you.
 
-- When a provider shows the QR code there should be an option to show the secret key instead.  Copy and paste that into the form when prompted.
+- When a provider shows the QR code there should be an option to show the *secret key* instead.  Copy and paste that into the form when prompted.
 
 
 ### Getting a token
 
-OTP will show the current token under each of your devices.  Selecting one will copy the code to the clipboard.
+OTP will show the current token under each of your devices.  Selecting one will copy the code to the clipboard *and paste it to the frontmost app*.
 
-- Ctrl - Don't automatically paste the code to the frontmost app
-- Shift - Show the code using Large Type
-- Ctrl + Shift - Automatically paste the code to the frontmost app and "press" return
-- Cmd - Show the MFA device's QR code (to scan into your favorite phone app)
-- Fn - Delete the MFA device from the database
+- &lt;kbd&gt;􀆍&lt;/kbd&gt; - Automatically paste the code to the frontmost app
+- &lt;kbd&gt;􀆝&lt;/kbd&gt; - Show the code using Large Type
+- &lt;kbd&gt;􀆍&lt;/kbd&gt;+&lt;kbd&gt;􀆝&lt;/kbd&gt; - Automatically paste the code to the frontmost app and "press" return
+- &lt;kbd&gt;􀆔&lt;/kbd&gt; - Show the MFA device's QR code (to scan into your favorite phone app)
+- &lt;kbd&gt;􀥌&lt;/kbd&gt; - Delete the MFA device from the database
 
 OTP will also search recent Messages for authentication codes.</string>
 	<key>uidata</key>
@@ -1295,7 +1299,7 @@ OTP will also search recent Messages for authentication codes.</string>
 			<key>xpos</key>
 			<real>725</real>
 			<key>ypos</key>
-			<real>540</real>
+			<real>430</real>
 		</dict>
 		<key>4E800D09-582B-41F0-BE29-82C9F05B77C6</key>
 		<dict>
@@ -1342,7 +1346,7 @@ OTP will also search recent Messages for authentication codes.</string>
 			<key>xpos</key>
 			<real>725</real>
 			<key>ypos</key>
-			<real>660</real>
+			<real>550</real>
 		</dict>
 		<key>5E06FC9C-3BBF-4A1F-970D-97225C405F3A</key>
 		<dict>
@@ -1380,7 +1384,7 @@ OTP will also search recent Messages for authentication codes.</string>
 			<key>xpos</key>
 			<real>725</real>
 			<key>ypos</key>
-			<real>420</real>
+			<real>665</real>
 		</dict>
 		<key>66E953C1-C46B-4A1E-9F0C-F356F3E6360B</key>
 		<dict>
@@ -1506,7 +1510,7 @@ OTP will also search recent Messages for authentication codes.</string>
 			<key>xpos</key>
 			<real>890</real>
 			<key>ypos</key>
-			<real>540</real>
+			<real>430</real>
 		</dict>
 		<key>DDAFECB2-8EB8-4350-9D10-1EBE0DB95156</key>
 		<dict>
@@ -1569,7 +1573,7 @@ OTP will also search recent Messages for authentication codes.</string>
 				<true/>
 			</dict>
 			<key>description</key>
-			<string>Only search for codes sent by SMS no older than this many minutes.</string>
+			<string>Ignore codes in the Messages app that are more than this many minutes old.</string>
 			<key>label</key>
 			<string>Maximum age of SMS codes</string>
 			<key>type</key>
@@ -1642,7 +1646,7 @@ OTP will also search recent Messages for authentication codes.</string>
 		</dict>
 	</array>
 	<key>version</key>
-	<string>2.1.0</string>
+	<string>2.2.0</string>
 	<key>webaddress</key>
 	<string>https://github.com/ajrosen/Alfred</string>
 </dict>

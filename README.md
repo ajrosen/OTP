@@ -1,6 +1,6 @@
 ## OTP
 
-Like [Authy](https://authy.com), [OTP Auth](https://cooperrs.de/otpauth.html), [Okta Verify](https://help.okta.com/en/prod/end-user/Content/Topics/end-user/ov-overview.htm), etc., but using your Mac and a SQLite database.  OTP will also search recent text messages for authentication codes.
+Like [Authy](https://authy.com), [OTP Auth](https://cooperrs.de/otpauth.html), [Okta Verify](https://help.okta.com/en/prod/end-user/Content/Topics/end-user/ov-overview.htm), etc., but using your Mac and a SQLite database.
 
 
 ### YOU MUST PROTECT THE DATABASE
@@ -9,7 +9,7 @@ The data stored is as sensitive as your passwords.  If someone gains access to y
 
 This is true for all authenticator applications.
 
-I recommend storing the database locally, or using a cloud storage service with end-to-end encryption.  Eg., [Sync.com](https://www.sync.com/?_sync_refer=e50112).
+I recommend storing the database locally, or using a cloud storage service with end-to-end encryption.  Eg., [Sync.com](https://www.sync.com/?_sync_refer=2dcb35af0) or [MEGA](https://mega.nz), but not iCloud, Dropbox, Google Drive, or OneDrive.
 
 
 ### Requirements
@@ -23,7 +23,7 @@ OTP relies on a few packages to generate tokens, import QR codes, and generate Q
 
 Virtual MFA devices typically have two fields: Issuer (the provider or service the device is associated with) and Account (usually the username you use to login).
 
-OTP adds an (optional) explicit ***Username*** field.  This can be useful when you have multiple logins to the same account.  Eg., an AWS account where you have separate MFA devices for different IAM users.
+OTP adds an (optional) explicit ***Username*** field.  This can be useful when you have multiple logins to the same account.  Eg., an AWS account where you have separate MFA devices for different IAM or Identity Center users.
 
 You can add a device with its QR code or with its secret key.
 
@@ -34,10 +34,12 @@ You can add a device with its QR code or with its secret key.
 
 ### Getting a token
 
-OTP will show the current token under each of your devices.  Selecting one will copy the code to the clipboard.
+OTP will show the current token under each of your devices.  Selecting one will copy the code to the clipboard *and paste it to the frontmost app*.
 
-- Ctrl - Automatically paste the code to the frontmost app
-- Shift - Show the code using Large Type
-- Ctrl + Shift - Automatically paste the code to the frontmost app and "press" return
-- Cmd - Show the MFA device's QR code (to scan into your favorite phone app)
-- Fn - Delete the MFA device from the database
+- <kbd>􀆍</kbd> - Do *not* automatically paste the code to the frontmost app
+- <kbd>􀆝</kbd> - Show the code using Large Type
+- <kbd>􀆍</kbd>+<kbd>􀆝</kbd> - Automatically paste the code to the frontmost app and "press" return
+- <kbd>􀆔</kbd> - Show the MFA device's QR code (to scan into your favorite phone app)
+- <kbd>􀥌</kbd> - Delete the MFA device from the database
+
+OTP will also search recent Messages for authentication codes.
